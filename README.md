@@ -1,7 +1,7 @@
 <!-- HERO PROFILE CARD -->
 <p align="center">
   <a href="https://www.linkedin.com/in/iibibrhm/">
-    <img src="./assets/hero-card.png" width="100%" alt="Iib Ibrahim" />
+    <img src="./assets/hero-card.svg" width="100%" alt="Iib Ibrahim" />
   </a>
 </p>
 
