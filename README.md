@@ -1,85 +1,67 @@
-<br clear="both">
-
-<h1 data-importer="text" align="center">Hi, I'am Iib Ibrahim👋</h1>
-
-###
-
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/iibibrhm/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+<!-- HERO PROFILE CARD -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/iibibrhm/">
+    <img src="./assets/hero-card.png" width="100%" alt="Iib Ibrahim" />
   </a>
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  <a href="mailto:iib.ibrahim.id@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
+</p>
+
+<div align="center">
+  <a href="https://github.com/Ibrhm1">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=67E8F9&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;Building+Real-World+Projects;Always+Learning+%26+Improving" alt="Typing SVG" />
   </a>
 </div>
 
-###
+---
 
-<h3 data-importer="text" align="left">👩‍💻  About Me</h3>
+### About Me
 
-###
+Hello, I’m **Iib Ibrahim**, an Informatics student with an interest in full-stack web development.
 
-<p data-importer="text" align="left">I am an Informatics student, and I have an interest in the field of full-stack web development.</p>
+---
 
-###
+<div align="center">
 
-<h3 data-importer="text" align="left">🛠 Language and tools</h3>
+### Tech Stack
 
-###
+<p>
+  <img src="https://skillicons.dev/icons?i=html,js,ts,react,nextjs,astro,tailwind,bootstrap,vite,php,nodejs,express,nestjs,python,fastapi,go,mysql,postgres,mongodb,supabase,redis,prisma,git,postman,docker,vercel,netlify&perline=12" alt="Tech Stack" />
+</p>
 
-<br clear="both">
-
-<div data-importer="techs" align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/astro/FF5D01" height="40" alt="astro logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=express" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nestjs/E0234E" height="40" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="40" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=supabase" height="40" alt="supabase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="40" alt="vite logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=netlify" height="40" alt="netlify logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vercel" height="40" alt="vercel logo"  />
 </div>
 
-###
+---
 
-<br clear="both">
+<div align="center">
 
-<div data-importer="stats" align="left">
-  <img src="https://raw.githubusercontent.com/Ibrhm1/Ibrhm1/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+### GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ibrhm1&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=67e8f9&text_color=c9d1d9&icon_color=06b6d4&ring_color=06b6d4&border_radius=14" alt="Ibrhm1 GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrhm1&layout=compact&bg_color=0d1117&border_color=30363d&title_color=67e8f9&text_color=c9d1d9&icon_color=06b6d4&ring_color=06b6d4&border_radius=14" alt="Most Used Languages" />
+</p>
+
+<p>
+  <img height="165" src="https://streak-stats.demolab.com?user=Ibrhm1&background=0d1117&border=30363d&stroke=30363d&ring=06b6d4&fire=38bdf8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=67e8f9&sideLabels=8b949e&dates=8b949e&border_radius=14" alt="GitHub Streak" />
+</p>
+
 </div>
 
-###
+---
+
+<div align="center">
+
+### Reach Me
+
+<p>
+  <a href="mailto:iib.ibrahim.id@gmail.com">
+    <img src="https://img.shields.io/badge/email-iib.ibrahim.id%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0d1117" alt="Email" />
+  </a>
+  <a href="https://instagram.com/iibibrhm">
+    <img src="https://img.shields.io/badge/instagram-%40iibibrhm-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=0d1117" alt="Instagram" />
+  </a>
+  <a href="https://linkedin.com/in/iibibrhm">
+    <img src="https://img.shields.io/badge/linkedin-iibibrhm-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0d1117" alt="LinkedIn" />
+  </a>
+</p>
+
+</div>
